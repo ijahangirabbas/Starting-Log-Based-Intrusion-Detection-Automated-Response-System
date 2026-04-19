@@ -4,6 +4,8 @@ from threat_detector import detect_threats
 from response_handler import simulate_response, blocked_ips, locked_accounts
 import os
 
+import utils.transport
+import utils.session
 def classify_risk(failed_attempts):
     if failed_attempts >= 10:
         return "High"
